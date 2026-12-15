@@ -1,39 +1,25 @@
-// Get the switch element
-const toggleSwitch = document.querySelector('.switch input[type="checkbox"]');
+// Day / night switch. The saved choice is applied in <head> before the page paints.
+const root = document.documentElement;
+const modeToggle = document.getElementById('modeToggle');
+
+function showMode() {
+    const night = root.classList.contains('night');
+    modeToggle.setAttribute('aria-pressed', String(night));
+    modeToggle.title = night ? 'Switch to day' : 'Switch to night';
+}
+
+modeToggle.addEventListener('click', () => {
+    const night = root.classList.toggle('night');
+    try {
+        localStorage.setItem('daydream-mode', night ? 'night' : 'day');
+    } catch (e) { /* storage blocked: the switch still works for this visit */ }
+    showMode();
+});
+showMode();
+
+// Back to top button
 const topBtn = document.getElementById('topBtn');
-
-// Load theme from local storage
-const currentTheme = localStorage.getItem('theme');
-if (currentTheme) {
-    document.body.classList.add(currentTheme);
-    if (currentTheme === 'light-mode') {
-        toggleSwitch.checked = true;
-    }
-}
-
-// Toggle dark and light mode
-toggleSwitch.addEventListener('change', (e) => {
-    if (e.target.checked) {
-        document.body.classList.add('light-mode');
-        localStorage.setItem('theme', 'light-mode');
-    } else {
-        document.body.classList.remove('light-mode');
-        localStorage.setItem('theme', 'dark-mode');
-    }
-});
-
-// Scroll to top button
-window.onscroll = function() { scrollFunction() };
-
-function scrollFunction() {
-    if (document.body.scrollTop > 20 || document.documentElement.scrollTop > 20) {
-        topBtn.style.display = "block";
-    } else {
-        topBtn.style.display = "none";
-    }
-}
-
-topBtn.addEventListener('click', () => {
-    document.body.scrollTop = 0; // For Safari
-    document.documentElement.scrollTop = 0; // For Chrome, Firefox, IE, and Opera
-});
+const updateTopBtn = () => topBtn.classList.toggle('show', window.scrollY > 400);
+window.addEventListener('scroll', updateTopBtn, { passive: true });
+topBtn.addEventListener('click', () => window.scrollTo({ top: 0 }));
+updateTopBtn();

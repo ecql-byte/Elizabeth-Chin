@@ -5,268 +5,196 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Elizabeth Chin - Portfolio</title>
+    <link rel="preload" href="fonts/fredoka.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="styles.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-<style>
-    .tech-icons i:hover {
-        transform: scale(1.2);
-    }
-</style>
+    <script>
+        try { if (localStorage.getItem('daydream-mode') === 'night') document.documentElement.classList.add('night'); } catch (e) {}
+    </script>
 </head>
 
 <body>
-    <header class="dark-menu header">
-        <a href="https://ecql-byte.github.io/Elizabeth-Chin" class="logo">
-            <span class="logo-name" id="logoName" style="color: #ac30e9">Elizabeth Chin</span>
-        </a>
-        <input class="menu-btn" type="checkbox" id="menu-btn">
-        <label class="menu-icon" for="menu-btn" style="color: white;">
-            <span class="navicon navicon-dark"></span>
-        </label>
-        <ul class="dark-menu menu">
-            <li><a href="#skills">Skills</a></li>
-            <li><a href="#experience">Work Experience</a></li>
-            <li><a href="#contact">Contact Me</a></li>
-            <li>
-                <label class="switch">
-                    <input type="checkbox" id="modeToggle">
-                    <span class="slider round">
-                        <span class="emoji">
-                            <img alt="🌜" draggable="false" src="https://cdnjs.cloudflare.com/ajax/libs/twemoji/14.0.2/72x72/1f31c.png" style="height: 1em; width: 1em; margin: 0 0.05em 0 0.1em; vertical-align: -0.1em;">
-                        </span>
-                    </span>
-                </label>
-            </li>
-        </ul>
-    </header>
-
-    <section class="intro">
-        <div class="intro-text">
-            <h2>Hi all, I'm Elizabeth <span>👋</span></h2>
-            <p>
-                A Data Science professional with a Master’s degree from Dartmouth College, specializing in data analytics, machine learning, and health informatics. I bring experience in data wrangling, visualization, and regulatory-compliant analysis in healthcare.
-            </p>
-            <div class="buttons">
-                <button onclick="window.location.href='tel:+12399194448'">Contact Me</button>
-                <button onclick="window.open('Elizabeth Chin Resume.pdf', '_blank')">See My Resume</button>
+    <!-- Icons: Font Awesome Free 6.5.1 (https://fontawesome.com), CC BY 4.0. Fonts: Fredoka and Nunito, SIL Open Font License. -->
+    <div class="top">
+        <svg class="scene" viewBox="0 0 1440 640" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+            <defs>
+                <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop class="sky-1" offset="0"/><stop class="sky-2" offset=".6"/><stop class="sky-3" offset="1"/></linearGradient>
+                <g id="flower"><circle cy="-11" r="8" transform="rotate(0)"/><circle cy="-11" r="8" transform="rotate(60)"/><circle cy="-11" r="8" transform="rotate(120)"/><circle cy="-11" r="8" transform="rotate(180)"/><circle cy="-11" r="8" transform="rotate(240)"/><circle cy="-11" r="8" transform="rotate(300)"/><circle r="7" fill="#fff6d0"/></g>
+                <g id="cloud"><circle r="34"/><circle cx="42" cy="-18" r="44"/><circle cx="92" cy="-4" r="36"/><rect x="-34" width="162" height="34" rx="17"/></g>
+                <mask id="crescent"><rect x="800" y="60" width="200" height="200" fill="#fff"/><circle cx="924" cy="148" r="40" fill="#000"/></mask>
+            </defs>
+            <rect width="1440" height="640" fill="url(#sky)"/>
+            <g class="night-sky" fill="#fff6d0"><circle cx="1329" cy="215" r="2.5"/><circle cx="832" cy="305" r="3.0"/><circle cx="478" cy="1" r="1.8"/><circle cx="1309" cy="-38" r="1.9"/><circle cx="741" cy="6" r="2.0"/><circle cx="1243" cy="194" r="2.5"/><circle cx="1353" cy="99" r="2.6"/><circle cx="1264" cy="-16" r="2.8"/><circle cx="911" cy="-2" r="2.1"/><circle cx="854" cy="-5" r="3.0"/><circle cx="1274" cy="296" r="3.0"/><circle cx="1307" cy="244" r="1.8"/><circle cx="15" cy="39" r="1.4"/><circle cx="1067" cy="136" r="2.6"/><circle cx="705" cy="-59" r="3.0"/><circle cx="917" cy="309" r="1.2"/><circle cx="1296" cy="15" r="3.1"/><circle cx="321" cy="24" r="2.3"/><circle cx="1028" cy="139" r="1.3"/><circle cx="991" cy="297" r="1.3"/><circle cx="1272" cy="285" r="3.2"/><circle cx="1374" cy="246" r="2.0"/><circle cx="574" cy="34" r="2.0"/><circle cx="1277" cy="164" r="1.9"/><circle cx="895" cy="234" r="1.9"/><circle cx="1044" cy="109" r="1.6"/><circle cx="911" cy="289" r="3.0"/><circle cx="1362" cy="133" r="1.6"/><circle cx="643" cy="6" r="2.5"/><circle cx="1090" cy="85" r="2.7"/><circle cx="1318" cy="304" r="2.6"/><circle cx="1381" cy="-50" r="2.7"/><circle cx="866" cy="230" r="3.0"/><circle cx="53" cy="-6" r="1.4"/><circle cx="156" cy="-26" r="1.2"/><circle cx="871" cy="318" r="1.6"/><circle cx="192" cy="21" r="2.5"/><circle cx="176" cy="24" r="2.4"/><circle cx="246" cy="-29" r="1.7"/><circle cx="931" cy="162" r="2.2"/><circle cx="1431" cy="-30" r="2.0"/><circle cx="453" cy="-58" r="1.2"/><circle cx="595" cy="-23" r="1.7"/><circle cx="1331" cy="251" r="2.7"/><circle cx="1153" cy="205" r="2.3"/><circle cx="900" cy="160" r="46" mask="url(#crescent)"/></g>
+            <g class="clouds"><use href="#cloud" transform="translate(620 92) scale(0.8)"/><use href="#cloud" transform="translate(1240 150) scale(1.05)"/><use href="#cloud" transform="translate(60 330) scale(0.7)"/><use href="#cloud" transform="translate(900 330) scale(0.6)"/></g>
+            <path class="hill-far" d="M0 520C240 430 430 470 640 520S1120 590 1440 450V640H0Z"/>
+            <path class="hill-mid" d="M0 570C220 520 480 600 760 550S1240 500 1440 560V640H0Z"/>
+            <path class="stem" d="M34 628 V594"/><path class="leaf" d="M34 616 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="34" y="594" fill="#ff7fae"/>
+            <path class="stem" d="M94 626 V549"/><path class="leaf" d="M94 599 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="94" y="549" fill="#ffd95e"/>
+            <path class="stem" d="M154 624 V572"/><path class="leaf" d="M154 605 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="154" y="572" fill="#b79bff"/>
+            <path class="stem" d="M214 622 V571"/><path class="leaf" d="M214 604 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="214" y="571" fill="#ff9d6e"/>
+            <path class="stem" d="M274 621 V544"/><path class="leaf" d="M274 594 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="274" y="544" fill="#7cc4ff"/>
+            <path class="stem" d="M334 620 V550"/><path class="leaf" d="M334 595 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="334" y="550" fill="#ff7fae"/>
+            <path class="stem" d="M394 620 V556"/><path class="leaf" d="M394 598 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="394" y="556" fill="#ffd95e"/>
+            <path class="stem" d="M454 621 V536"/><path class="leaf" d="M454 591 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="454" y="536" fill="#b79bff"/>
+            <path class="stem" d="M514 622 V534"/><path class="leaf" d="M514 592 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="514" y="534" fill="#ff9d6e"/>
+            <path class="stem" d="M574 624 V543"/><path class="leaf" d="M574 596 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="574" y="543" fill="#7cc4ff"/>
+            <path class="stem" d="M634 626 V536"/><path class="leaf" d="M634 595 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="634" y="536" fill="#ff7fae"/>
+            <path class="stem" d="M694 629 V538"/><path class="leaf" d="M694 597 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="694" y="538" fill="#ffd95e"/>
+            <path class="stem" d="M754 631 V530"/><path class="leaf" d="M754 596 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="754" y="530" fill="#b79bff"/>
+            <path class="stem" d="M814 633 V555"/><path class="leaf" d="M814 606 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="814" y="555" fill="#ff9d6e"/>
+            <path class="stem" d="M874 635 V548"/><path class="leaf" d="M874 604 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="874" y="548" fill="#7cc4ff"/>
+            <path class="stem" d="M934 636 V531"/><path class="leaf" d="M934 599 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="934" y="531" fill="#ff7fae"/>
+            <path class="stem" d="M994 636 V530"/><path class="leaf" d="M994 599 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="994" y="530" fill="#ffd95e"/>
+            <path class="stem" d="M1054 636 V555"/><path class="leaf" d="M1054 607 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1054" y="555" fill="#b79bff"/>
+            <path class="stem" d="M1114 635 V524"/><path class="leaf" d="M1114 596 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1114" y="524" fill="#ff9d6e"/>
+            <path class="stem" d="M1174 633 V529"/><path class="leaf" d="M1174 597 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1174" y="529" fill="#7cc4ff"/>
+            <path class="stem" d="M1234 631 V505"/><path class="leaf" d="M1234 587 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1234" y="505" fill="#ff7fae"/>
+            <path class="stem" d="M1294 629 V505"/><path class="leaf" d="M1294 585 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1294" y="505" fill="#ffd95e"/>
+            <path class="stem" d="M1354 627 V530"/><path class="leaf" d="M1354 593 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1354" y="530" fill="#b79bff"/>
+            <path class="stem" d="M1414 624 V508"/><path class="leaf" d="M1414 584 q14 -14 20 -2 q-8 10 -20 2"/><use href="#flower" x="1414" y="508" fill="#ff9d6e"/>
+            <path class="hill-near" d="M0 616C300 596 560 636 820 614S1260 602 1440 622V640H0Z"/>
+        </svg>
+        <header class="head">
+            <div class="wrap">
+                <a class="logo" href="https://ecql-byte.github.io/Elizabeth-Chin">Elizabeth Chin</a>
+                <nav aria-label="Main">
+                    <ul class="nav">
+                        <li>
+                            <a href="#skills">Skills</a></li>
+                        <li>
+                            <a href="#experience">Work Experience</a></li>
+                        <li>
+                            <a href="#contact">Contact Me</a></li>
+                        <li>
+                            <button class="mode" id="modeToggle" type="button" aria-label="Night mode" aria-pressed="false"><span class="moon"><svg class="i" viewBox="0 0 384 512" aria-hidden="true"><path d="M223.5 32C100 32 0 132.3 0 256S100 480 223.5 480c60.6 0 115.5-24.2 155.8-63.4c5-4.9 6.3-12.5 3.1-18.7s-10.1-9.7-17-8.5c-9.8 1.7-19.8 2.6-30.1 2.6c-96.9 0-175.5-78.8-175.5-176c0-65.8 36-123.1 89.3-153.3c6.1-3.5 9.2-10.5 7.7-17.3s-7.3-11.9-14.3-12.5c-6.3-.5-12.6-.8-19-.8z"/></svg></span><span class="sun"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M361.5 1.2c5 2.1 8.6 6.6 9.6 11.9L391 121l107.9 19.8c5.3 1 9.8 4.6 11.9 9.6s1.5 10.7-1.6 15.2L446.9 256l62.3 90.3c3.1 4.5 3.7 10.2 1.6 15.2s-6.6 8.6-11.9 9.6L391 391 371.1 498.9c-1 5.3-4.6 9.8-9.6 11.9s-10.7 1.5-15.2-1.6L256 446.9l-90.3 62.3c-4.5 3.1-10.2 3.7-15.2 1.6s-8.6-6.6-9.6-11.9L121 391 13.1 371.1c-5.3-1-9.8-4.6-11.9-9.6s-1.5-10.7 1.6-15.2L65.1 256 2.8 165.7c-3.1-4.5-3.7-10.2-1.6-15.2s6.6-8.6 11.9-9.6L121 121 140.9 13.1c1-5.3 4.6-9.8 9.6-11.9s10.7-1.5 15.2 1.6L256 65.1 346.3 2.8c4.5-3.1 10.2-3.7 15.2-1.6zM160 256a96 96 0 1 1 192 0 96 96 0 1 1 -192 0zm224 0a128 128 0 1 0 -256 0 128 128 0 1 0 256 0z"/></svg></span></button></li></ul></nav>
+        </div></header>
+        <section class="wrap hero" id="home">
+            <div>
+                <h1>Hi all, I'm Elizabeth <span aria-hidden="true">👋</span></h1>
+                <p>A Data Science professional with a Master’s degree from Dartmouth College, specializing in data analytics, machine learning, and health informatics. I bring experience in data wrangling, visualization, and regulatory-compliant analysis in healthcare.</p>
+                <div class="btns">
+                    <a class="btn" href="tel:+12399194448">Contact Me</a>
+                    <a class="btn alt" href="Elizabeth%20Chin%20Resume.pdf" target="_blank" rel="noopener">See My Resume</a></div>
+                <div class="social">
+                    <a href="https://github.com/ecql-byte" aria-label="GitHub"><svg class="i" viewBox="0 0 496 512" aria-hidden="true"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></svg></a>
+                    <a href="https://www.linkedin.com/in/elizabethchin1668/" aria-label="LinkedIn"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg></a>
+                    <a href="mailto:echin34119@gmail.com" aria-label="Email"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg></a>
+                    <a href="https://www.instagram.com/ecql.26/" aria-label="Instagram"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"/></svg></a></div>
             </div>
-
-            <div class="social-links">
-                <a href="https://github.com/ecql-byte"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub" width="30"></a>
-                <a href="https://www.linkedin.com/in/elizabethchin1668/"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn" width="30"></a>
-                <a href="mailto:echin34119@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email" width="30"></a>
-                <a href="https://www.instagram.com/ecql.26/"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt="Instagram" width="30"></a>
-            </div>
-        </div>
-        <div class="intro-image">
-            <img src="./profile.jfif" alt="Illustrative Image" style="max-width: 100%; height: auto; max-height: 400px;">
-        </div>
-    </section>
-
-    <section class="skills-main-div" id="skills">
-        <div class="skills-illustration">
-            <img src="beaver.gif" alt="Animated pink beaver with long black hair and round glasses working on a laptop, beside books labeled Python, SQL and ML">
-        </div>
-        <div class="skills-text">
+            <div class="photo"><img src="profile.jfif" alt="Elizabeth Chin"></div>
+        </section>
+    </div>
+    <section class="sec skills-section" id="skills">
+        <div class="wrap">
             <h2>What I Do</h2>
-            <p class="skills-description">DATA SCIENCE PROFESSIONAL PASSIONATE ABOUT HEALTHCARE INSIGHTS</p>
-
-            <div class="tech-icons">
-    <div style="text-align: center; margin: 10px;">
-        <i class="fab fa-python" title="Python" style="font-size: 40px; color: #306998; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #306998; margin-top: 5px;">Python</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-project-diagram" title="R Programming" style="font-size: 40px; color: #276DC3; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #276DC3; margin-top: 5px;">R Programming</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-database" title="SQL" style="font-size: 40px; color: #F29111; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #F29111; margin-top: 5px;">SQL</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-chart-pie" title="Tableau" style="font-size: 40px; color: #E97627; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #E97627; margin-top: 5px;">Tableau</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-chart-bar" title="Power BI" style="font-size: 40px; color: #F2C811; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #F2C811; margin-top: 5px;">Power BI</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-file-excel" title="Excel" style="font-size: 40px; color: #217346; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #217346; margin-top: 5px;">Excel</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-chart-line" title="SPSS" style="font-size: 40px; color: #FFA500; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #FFA500; margin-top: 5px;">SPSS</p>
-    </div>
-    <div style="text-align: center; margin: 10px;">
-        <i class="fas fa-book" title="Jupyter Notebook" style="font-size: 40px; color: #DA5B0B; transition: transform 0.3s ease;"></i>
-        <p style="font-size: 16px; font-weight: bold; color: #DA5B0B; margin-top: 5px;">Jupyter Notebook</p>
-    </div>
-</div>
-
-
-            <ul class="skills-list">
-                <li> Data visualization using Tableau and Power BI</li>
-                <li> Data wrangling and statistical modeling in Python and R</li>
-                <li> Applied machine learning for healthcare data insights</li>
-                <li> Experience with health informatics and HIPAA compliance</li>
-            </ul>
-        </div>
-    </section>
-
-    <section class="education-section" id="education">
-        <h1 class="education-heading">Education</h1>
-        <div class="education-card-container">
-            <div class="education-card">
-                <div class="education-card-left">
-                    <img class="education-roundedimg" src="college.jfif" alt="Dartmouth College Logo">
-                </div>
-                <div class="education-card-right">
-                    <h5 class="education-text-school">Dartmouth College</h5>
-                    <div class="education-text-details">
-                        <h5 class="education-text-subHeader">Master of Science in Health Data Science</h5>
-                        <p class="education-text-duration">Jun 2023 - Sept 2024</p>
-                        <p class="education-text-duration">Key Coursework: Data Visualization, Data Wrangling, Machine Learning, Applied Biostatistics, and more.</p>
-                    </div>
+            <div class="what">
+                <img src="beaver.gif" alt="Animated pink beaver with long black hair and round glasses working on a laptop">
+                <div>
+                    <p class="lede">Data science professional passionate about healthcare insights</p>
+                    <ul class="skills">
+                        <li><span class="ic"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M439.8 200.5c-7.7-30.9-22.3-54.2-53.4-54.2h-40.1v47.4c0 36.8-31.2 67.8-66.8 67.8H172.7c-29.2 0-53.4 25-53.4 54.3v101.8c0 29 25.2 46 53.4 54.3 33.8 9.9 66.3 11.7 106.8 0 26.9-7.8 53.4-23.5 53.4-54.3v-40.7H226.2v-13.6h160.2c31.1 0 42.6-21.7 53.4-54.2 11.2-33.5 10.7-65.7 0-108.6zM286.2 404c11.1 0 20.1 9.1 20.1 20.3 0 11.3-9 20.4-20.1 20.4-11 0-20.1-9.2-20.1-20.4.1-11.3 9.1-20.3 20.1-20.3zM167.8 248.1h106.8c29.7 0 53.4-24.5 53.4-54.3V91.9c0-29-24.4-50.7-53.4-55.6-35.8-5.9-74.7-5.6-106.8.1-45.2 8-53.4 24.7-53.4 55.6v40.7h106.9v13.6h-147c-31.1 0-58.3 18.7-66.8 54.2-9.8 40.7-10.2 66.1 0 108.6 7.6 31.6 25.7 54.2 56.8 54.2H101v-48.8c0-35.3 30.5-66.4 66.8-66.4zm-6.7-142.6c-11.1 0-20.1-9.1-20.1-20.3.1-11.3 9-20.4 20.1-20.4 11 0 20.1 9.2 20.1 20.4s-9 20.3-20.1 20.3z"/></svg></span>Python</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 581 512" aria-hidden="true"><path d="M581 226.6C581 119.1 450.9 32 290.5 32S0 119.1 0 226.6C0 322.4 103.3 402 239.4 418.1V480h99.1v-61.5c24.3-2.7 47.6-7.4 69.4-13.9L448 480h112l-67.4-113.7c54.5-35.4 88.4-84.9 88.4-139.7zm-466.8 14.5c0-73.5 98.9-133 220.8-133s211.9 40.7 211.9 133c0 50.1-26.5 85-70.3 106.4-2.4-1.6-4.7-2.9-6.4-3.7-10.2-5.2-27.8-10.5-27.8-10.5s86.6-6.4 86.6-92.7-90.6-87.9-90.6-87.9h-199V361c-74.1-21.5-125.2-67.1-125.2-119.9zm225.1 38.3v-55.6c57.8 0 87.8-6.8 87.8 27.3 0 36.5-38.2 28.3-87.8 28.3zm-.9 72.5H365c10.8 0 18.9 11.7 24 19.2-16.1 1.9-33 2.8-50.6 2.9v-22.1z"/></svg></span>R Programming</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M448 80v48c0 44.2-100.3 80-224 80S0 172.2 0 128V80C0 35.8 100.3 0 224 0S448 35.8 448 80zM393.2 214.7c20.8-7.4 39.9-16.9 54.8-28.6V288c0 44.2-100.3 80-224 80S0 332.2 0 288V186.1c14.9 11.8 34 21.2 54.8 28.6C99.7 230.7 159.5 240 224 240s124.3-9.3 169.2-25.3zM0 346.1c14.9 11.8 34 21.2 54.8 28.6C99.7 390.7 159.5 400 224 400s124.3-9.3 169.2-25.3c20.8-7.4 39.9-16.9 54.8-28.6V432c0 44.2-100.3 80-224 80S0 476.2 0 432V346.1z"/></svg></span>SQL</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 576 512" aria-hidden="true"><path d="M304 240V16.6c0-9 7-16.6 16-16.6C443.7 0 544 100.3 544 224c0 9-7.6 16-16.6 16H304zM32 272C32 150.7 122.1 50.3 239 34.3c9.2-1.3 17 6.1 17 15.4V288L412.5 444.5c6.7 6.7 6.2 17.7-1.5 23.1C371.8 495.6 323.8 512 272 512C139.5 512 32 404.6 32 272zm526.4 16c9.3 0 16.6 7.8 15.4 17c-7.7 55.9-34.6 105.6-73.9 142.3c-6 5.6-15.4 5.2-21.2-.7L320 288H558.4z"/></svg></span>Tableau</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M32 32c17.7 0 32 14.3 32 32V400c0 8.8 7.2 16 16 16H480c17.7 0 32 14.3 32 32s-14.3 32-32 32H80c-44.2 0-80-35.8-80-80V64C0 46.3 14.3 32 32 32zM160 224c17.7 0 32 14.3 32 32v64c0 17.7-14.3 32-32 32s-32-14.3-32-32V256c0-17.7 14.3-32 32-32zm128-64V320c0 17.7-14.3 32-32 32s-32-14.3-32-32V160c0-17.7 14.3-32 32-32s32 14.3 32 32zm64 32c17.7 0 32 14.3 32 32v96c0 17.7-14.3 32-32 32s-32-14.3-32-32V224c0-17.7 14.3-32 32-32zM480 96V320c0 17.7-14.3 32-32 32s-32-14.3-32-32V96c0-17.7 14.3-32 32-32s32 14.3 32 32z"/></svg></span>Power BI</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 384 512" aria-hidden="true"><path d="M64 0C28.7 0 0 28.7 0 64V448c0 35.3 28.7 64 64 64H320c35.3 0 64-28.7 64-64V160H256c-17.7 0-32-14.3-32-32V0H64zM256 0V128H384L256 0zM155.7 250.2L192 302.1l36.3-51.9c7.6-10.9 22.6-13.5 33.4-5.9s13.5 22.6 5.9 33.4L221.3 344l46.4 66.2c7.6 10.9 5 25.8-5.9 33.4s-25.8 5-33.4-5.9L192 385.8l-36.3 51.9c-7.6 10.9-22.6 13.5-33.4 5.9s-13.5-22.6-5.9-33.4L162.7 344l-46.4-66.2c-7.6-10.9-5-25.8 5.9-33.4s25.8-5 33.4 5.9z"/></svg></span>Excel</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M64 64c0-17.7-14.3-32-32-32S0 46.3 0 64V400c0 44.2 35.8 80 80 80H480c17.7 0 32-14.3 32-32s-14.3-32-32-32H80c-8.8 0-16-7.2-16-16V64zm406.6 86.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L320 210.7l-57.4-57.4c-12.5-12.5-32.8-12.5-45.3 0l-112 112c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L240 221.3l57.4 57.4c12.5 12.5 32.8 12.5 45.3 0l128-128z"/></svg></span>SPSS</li>
+                        <li><span class="ic"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M96 0C43 0 0 43 0 96V416c0 53 43 96 96 96H384h32c17.7 0 32-14.3 32-32s-14.3-32-32-32V384c17.7 0 32-14.3 32-32V32c0-17.7-14.3-32-32-32H384 96zm0 384H352v64H96c-17.7 0-32-14.3-32-32s14.3-32 32-32zm32-240c0-8.8 7.2-16 16-16H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16zm16 48H336c8.8 0 16 7.2 16 16s-7.2 16-16 16H144c-8.8 0-16-7.2-16-16s7.2-16 16-16z"/></svg></span>Jupyter Notebook</li>
+                    </ul>
+                    <ul class="ticks">
+                        <li><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg><span>Data visualization using Tableau and Power BI</span></li>
+                        <li><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg><span>Data wrangling and statistical modeling in Python and R</span></li>
+                        <li><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg><span>Applied machine learning for healthcare data insights</span></li>
+                        <li><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 105.4c12.5 12.5 12.5 32.8 0 45.3l-256 256c-12.5 12.5-32.8 12.5-45.3 0l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0L160 338.7 393.4 105.4c12.5-12.5 32.8-12.5 45.3 0z"/></svg><span>Experience with health informatics and HIPAA compliance</span></li>
+                    </ul>
                 </div>
             </div>
-            <div class="education-card">
-                <div class="education-card-left">
-                    <img class="education-roundedimg" src="university.jfif" alt="University of Pittsburgh Logo">
-                </div>
-                <div class="education-card-right">
-                    <h5 class="education-text-school">University of Pittsburgh</h5>
-                    <div class="education-text-details">
-                        <h5 class="education-text-subHeader">Bachelor of Science in Health Informatics  with a Minor in Statistics </h5>
-                        <p class="education-text-duration">Aug 2019 - Apr 2023</p>
-                        <p class="education-text-desc">GPA: 3.7/4.0, graduated with Magna Cum Laude</p>
-                        <p class="education-text-desc">Relevant coursework includes Database Design, Data Analytics, and Quality Management.</p>
-                    </div>
-                </div>
+    </div></section>
+    <section class="sec education-section" id="education">
+        <div class="wrap">
+            <h2>Education</h2>
+            <div class="pair">
+                <div class="card edu"><img src="college.jfif" alt="Dartmouth College logo">
+                    <div>
+                        <h3>Dartmouth College</h3>
+                        <p class="sub">Master of Science in Health Data Science</p>
+                        <p class="meta">Jun 2023 - Sept 2024</p>
+                        <p class="meta">Key Coursework: Data Visualization, Data Wrangling, Machine Learning, Applied Biostatistics, and more.</p></div></div>
+                <div class="card edu"><img src="university.jfif" alt="University of Pittsburgh logo">
+                    <div>
+                        <h3>University of Pittsburgh</h3>
+                        <p class="sub">Bachelor of Science in Health Informatics with a Minor in Statistics</p>
+                        <p class="meta">Aug 2019 - Apr 2023</p>
+                        <p class="meta">GPA: 3.7/4.0, graduated with Magna Cum Laude. Relevant coursework includes Database Design, Data Analytics, and Quality Management.</p></div></div>
             </div>
-        </div>
-    </section>
-
-    <section class="experience-section" id="experience">
-        <h1 class="experience-heading">Work Experiences</h1>
-        <div class="experience-cards-container">
-            <div class="experience-card">
-                <div class="experience-card-header">
-                    <img src="sphere.jpg" alt="SPHERE Investments Logo" class="experience-logo experience-logo-wide">
-                    <h5 class="experience-company">SPHERE Investments, Miami, FL</h5>
-                </div>
-                <div class="experience-text-details">
-                    <h5 class="experience-role">Data Analyst</h5>
-                    <p class="experience-date">January 2025 – Present</p>
+    </div></section>
+    <section class="sec experience-section" id="experience">
+        <div class="wrap">
+            <h2>Work Experiences</h2>
+            <div class="pair">
+                <div class="card job">
+                    <div class="tile wide"><img src="sphere.jpg" alt="SPHERE Investments logo"></div>
+                    <h3>SPHERE Investments, Miami, FL</h3>
+                    <p class="sub">Data Analyst</p>
+                    <p class="meta">January 2025 – Present</p>
                     <ul>
                         <li>Support $200M+ in health investment portfolio growth by sourcing healthcare real estate acquisitions, managing the deal pipeline, and conducting target-market research.</li>
                         <li>Reduce manual legacy work by 45% by automating healthcare real estate data collection and reporting with Claude Code, Codex, Gemini, and Google Apps Script.</li>
                         <li>Build Power BI dashboards on healthcare spending, capacity, and disease patterns across US and European markets to inform market selection.</li>
-                        <li>Convert legacy PowerPoint decks into interactive HTML sites to standardize team-wide presentations.</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="experience-card">
-                <div class="experience-card-header">
-                    <img src="experience.png" alt="Elevance Health Logo" class="experience-logo">
-                    <h5 class="experience-company">Elevance Health (Remote)</h5>
-                </div>
-                <div class="experience-text-details">
-                    <h5 class="experience-role">Medicaid Business Analyst Intern</h5>
-                    <p class="experience-date">June 2022 – August 2022</p>
+                        <li>Convert legacy PowerPoint decks into interactive HTML sites to standardize team-wide presentations.</li></ul></div>
+                <div class="card job">
+                    <div class="tile"><img src="experience.png" alt="Elevance Health logo"></div>
+                    <h3>Elevance Health (Remote)</h3>
+                    <p class="sub">Medicaid Business Analyst Intern</p>
+                    <p class="meta">June 2022 – August 2022</p>
                     <ul>
                         <li>Improved data accuracy by 10%+ for 20,000+ pediatric Medicaid member records by monitoring record-keeping workflows and correcting system errors in line with Health Insurance Portability and Accountability Act (HIPAA) guidelines.</li>
                         <li>Strengthened data consistency across multiple providers by supporting a systems integration project that consolidated Medicaid member records into one unified record system.</li>
-                        <li>Informed compliance and quality reporting by analyzing member data trends with Excel pivot tables and presenting findings to evaluate operational challenges and improvement strategies.</li>
-                    </ul>
-                </div>
+                        <li>Informed compliance and quality reporting by analyzing member data trends with Excel pivot tables and presenting findings to evaluate operational challenges and improvement strategies.</li></ul></div>
             </div>
-        </div>
-    </section>
-
-    <section class="projects-section" id="projects">
-        <h1 class="skills-heading">Personal & Academic Projects</h1>
-        <p class="project-subtitle">Some of my data analysis and machine learning projects</p>
-        <div class="projects-container">
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="sleep.jfif" alt="Tracking Sleep Movement Project" class="card-image">
-                </div>
-                <div class="project-detail">
-                    <h5 class="card-title">Tracking Sleep Movement Using Wearable Technology | R Programming</h5>
-                    <p class="card-subtitle">Applied autoregression and spectral analyses on wearable data, uncovering trends in physical activity.</p>
-                    <div class="project-card-footer">
-                        <a href="https://github.com/ecql-byte/Tracking-Sleep-Movement-Using-Wearable-Technologies" class="project-tag">View Project</a>
-                    </div>
-                </div>
+    </div></section>
+    <section class="sec projects-section" id="projects">
+        <div class="wrap">
+            <h2>Personal &amp; Academic Projects</h2>
+            <div class="projects">
+                <div class="card project"><img src="sleep.jfif" alt="">
+                    <h3>Tracking Sleep Movement Using Wearable Technology</h3>
+                    <p class="tool">R Programming</p>
+                    <p>Applied autoregression and spectral analyses on wearable data, uncovering trends in physical activity.</p>
+                    <a class="go" href="https://github.com/ecql-byte/Tracking-Sleep-Movement-Using-Wearable-Technologies">View Project <svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+                <div class="card project"><img src="store.png" alt="">
+                    <h3>Super Store EDA</h3>
+                    <p class="tool">Python</p>
+                    <p>Performed EDA on sales data to uncover trends impacting profitability.</p>
+                    <a class="go" href="https://github.com/ecql-byte/SuperStore-EDA">View Project <svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+                <div class="card project"><img src="drug.jfif" alt="">
+                    <h3>Pharmaceutical Drug Introductions and Stock Performance</h3>
+                    <p class="tool">Tableau</p>
+                    <p>Analyzed drug launch data and its impact on stock prices using a Tableau dashboard.</p>
+                    <a class="go" href="https://github.com/ecql-byte/Pharmaceutical-Drug-Introductions-and-Stock-Performance">View Project <svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+                <div class="card project"><img src="tesla.png" alt="">
+                    <h3>Tesla-Lucid Project</h3>
+                    <p class="tool">Python, Power BI</p>
+                    <p>Built a model to predict Tesla and Lucid stock prices, visualized with Power BI.</p>
+                    <a class="go" href="https://github.com/ecql-byte/Tesla-Lucid-Project">View Project <svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
+                <div class="card project"><img src="upma.jfif" alt="">
+                    <h3>UPMC Hospital Ambulance Transfer Data Analysis</h3>
+                    <p class="tool">R Programming</p>
+                    <p>Wrangled and visualized data on ambulance transfers to identify trends and ensure compliance.</p>
+                    <a class="go" href="https://github.com/ecql-byte/UPMC-Hospital-s-Ambulance-Transfer-Data-Analysis">View Project <svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M438.6 278.6c12.5-12.5 12.5-32.8 0-45.3l-160-160c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L338.8 224 32 224c-17.7 0-32 14.3-32 32s14.3 32 32 32l306.7 0L233.4 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0l160-160z"/></svg></a></div>
             </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="store.png" alt="Super Store EDA" class="card-image">
-                </div>
-                <div class="project-detail">
-                    <h5 class="card-title">Super Store EDA | Python</h5>
-                    <p class="card-subtitle">Performed EDA on sales data to uncover trends impacting profitability.</p>
-                    <div class="project-card-footer">
-                        <a href="https://github.com/ecql-byte/SuperStore-EDA" class="project-tag">View Project</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="drug.jfif" alt="Pharmaceutical Drug Introductions and Stock Performance" class="card-image">
-                </div>
-                <div class="project-detail">
-                    <h5 class="card-title">Pharmaceutical Drug Introductions and Stock Performance | Tableau</h5>
-                    <p class="card-subtitle">Analyzed drug launch data and its impact on stock prices using a Tableau dashboard.</p>
-                    <div class="project-card-footer">
-                        <a href="https://github.com/ecql-byte/Pharmaceutical-Drug-Introductions-and-Stock-Performance" class="project-tag">View Project</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="tesla.png" alt="Tesla-Lucid Project" class="card-image">
-                </div>
-                <div class="project-detail">
-                    <h5 class="card-title">Tesla-Lucid Project | Python, Power BI</h5>
-                    <p class="card-subtitle">Built a model to predict Tesla and Lucid stock prices, visualized with Power BI.</p>
-                    <div class="project-card-footer">
-                        <a href="https://github.com/ecql-byte/Tesla-Lucid-Project" class="project-tag">View Project</a>
-                    </div>
-                </div>
-            </div>
-            <div class="project-card">
-                <div class="project-image">
-                    <img src="upma.jfif" alt="UPMC Hospital Ambulance Transfer Data Analysis" class="card-image">
-                </div>
-                <div class="project-detail">
-                    <h5 class="card-title">UPMC Hospital Ambulance Transfer Data Analysis | R Programming</h5>
-                    <p class="card-subtitle">Wrangled and visualized data on ambulance transfers to identify trends and ensure compliance.</p>
-                    <div class="project-card-footer">
-                        <a href="https://github.com/ecql-byte/UPMC-Hospital-s-Ambulance-Transfer-Data-Analysis" class="project-tag">View Project</a>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="contact" class="contact-section">
-        <h1 class="contact-title">Contact Me <span class="emoji">☎️</span></h1>
-        <p class="contact-subtitle">DISCUSS A PROJECT OR HAVE A JOB OPENING? I'M ACTIVELY SEEKING NEW OPPORTUNITIES IN DATA SCIENCE OF ANY INDUSTRY!</p>
-        <div class="contact-info">
-            <a href="tel:+1-239-919-4448" class="contact-detail">+1 (239) 919-4448</a><br>
-            <a href="mailto:echin34119@gmail.com" class="contact-detail">echin34119@gmail.com</a>
-        </div>
-        <div class="social-media">
-            <a href="https://www.linkedin.com/in/elizabethchin1668/" class="icon linkedin" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin"></i></a>
-        </div>
-    </section>
-
-    <button onclick="topFunction()" id="topBtn" title="Go to top">Top</button>
+    </div></section>
+    <section class="sec contact-section" id="contact">
+        <div class="wrap">
+            <h2>Contact Me</h2>
+            <div>
+                <p>Discuss a project or have a job opening? I'm actively seeking new opportunities in data science of any industry!</p>
+                <div class="reach">
+                    <a class="btn" href="tel:+12399194448"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M164.9 24.6c-7.7-18.6-28-28.5-47.4-23.2l-88 24C12.1 30.2 0 46 0 64C0 311.4 200.6 512 448 512c18 0 33.8-12.1 38.6-29.5l24-88c5.3-19.4-4.6-39.7-23.2-47.4l-96-40c-16.3-6.8-35.2-2.1-46.3 11.6L304.7 368C234.3 334.7 177.3 277.7 144 207.3L193.3 167c13.7-11.2 18.4-30 11.6-46.3l-40-96z"/></svg> +1 (239) 919-4448</a>
+                    <a class="btn alt" href="mailto:echin34119@gmail.com"><svg class="i" viewBox="0 0 512 512" aria-hidden="true"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48H48zM0 176V384c0 35.3 28.7 64 64 64H448c35.3 0 64-28.7 64-64V176L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></svg> echin34119@gmail.com</a>
+                    <a class="btn" href="https://www.linkedin.com/in/elizabethchin1668/"><svg class="i" viewBox="0 0 448 512" aria-hidden="true"><path d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"/></svg> LinkedIn</a></div></div>
+    </div></section>
+    <button id="topBtn" type="button" aria-label="Back to top"><svg class="i" viewBox="0 0 384 512" aria-hidden="true"><path d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"/></svg></button>
     <script src="script.js"></script>
-   
+</body>
 
 </html>
