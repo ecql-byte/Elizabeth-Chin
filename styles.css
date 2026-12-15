@@ -1,5 +1,6 @@
-/* Daydream theme: pastel sky, flower bar chart, sticker outlines.
-   Colors live in the two token blocks below; night mode only swaps tokens. */
+/* Daydream theme: pastel sky, a farm that changes with the seasons, sticker outlines.
+   Colors live in the token blocks below. <html data-season> picks the season (set in index.html),
+   and night mode swaps the sky and section colors. */
 
 @font-face {
     font-family: "Fredoka";
@@ -40,10 +41,6 @@
     --sky-3: #fff3cf;
     --cloud: 1;
     --night-sky: 0;
-    --hill-far: #c9b8f5;
-    --hill-mid: #8fd9b0;
-    --hill-near: #5fbf8a;
-    --stem: #2f8f5b;
 }
 
 :root.night {
@@ -68,10 +65,6 @@
     --sky-3: #94588c;
     --cloud: .16;
     --night-sky: 1;
-    --hill-far: #56438f;
-    --hill-mid: #33736a;
-    --hill-near: #265750;
-    --stem: #7fc9a0;
 }
 
 /* Colors that stay the same day and night */
@@ -84,6 +77,90 @@
     --rose: #ffb3cf;
     --lilac: #d9c5ff;
 }
+
+
+/* ---------- Seasons ---------- */
+
+/* Summer is the default farm: green and gold fields, ripe fruit */
+:root {
+    --far-1: #c9b8f5; --far-2: #b7a3ee; --ridge: #7fc98a;
+    --meadow: #8fd9b0; --meadow-near: #5fbf8a;
+    --crop-a: #8fd08c; --crop-b: #ffe08a; --crop-c: #a5dd9d; --crop-d: #cdb3f2;
+    --crop-e: #ffd1a0; --crop-f: #b9e6a4; --crop-g: #ffc2d4; --crop-h: #ffe9a6;
+    --leaf-1: #7fcf8f; --shade-1: #57ab6c;
+    --leaf-2: #93d47c; --shade-2: #68b055;
+    --leaf-3: #a3dc8e; --shade-3: #74b964;
+}
+
+:root[data-season="spring"] {
+    --pink: #ff9cc4;
+    --far-1: #d8cdf8; --far-2: #c6b8f2; --ridge: #9bd98a;
+    --meadow: #a9e6a6; --meadow-near: #79cf84;
+    --crop-a: #a8e08f; --crop-b: #fff0a0; --crop-c: #bfeaa0; --crop-d: #e0c8fa;
+    --crop-e: #ffd9c4; --crop-f: #cdf0b4; --crop-g: #ffc7de; --crop-h: #fff5c2;
+    --leaf-1: #ffb9d3; --shade-1: #f391b5;
+    --leaf-2: #ffd3e2; --shade-2: #f7abc6;
+    --leaf-3: #c4eca2; --shade-3: #94cf77;
+}
+
+:root[data-season="fall"] {
+    --pink: #ff9f61; --butter: #ffd064; --sky: #ffcf8f; --mint: #d5dc93; --rose: #ffb193; --lilac: #e6bccd;
+    --far-1: #dcb0ae; --far-2: #cb9499; --ridge: #c39a4c;
+    --meadow: #d3c56c; --meadow-near: #b3a052;
+    --crop-a: #c2bd6c; --crop-b: #f4ba52; --crop-c: #dcc670; --crop-d: #cf8a62;
+    --crop-e: #f2a058; --crop-f: #d2cc7c; --crop-g: #e58058; --crop-h: #ffd680;
+    --leaf-1: #f0713f; --shade-1: #c44f28;
+    --leaf-2: #f9a03f; --shade-2: #d27a20;
+    --leaf-3: #f6c445; --shade-3: #d19a22;
+}
+
+:root[data-season="winter"] {
+    --pink: #ff96ab;
+    --far-1: #d3dff5; --far-2: #bfcfee; --ridge: #ffffff;
+    --meadow: #f4f9fe; --meadow-near: #ffffff;
+    --crop-a: #e6f0fa; --crop-b: #f8fbff; --crop-c: #edf4fb; --crop-d: #dde5f7;
+    --crop-e: #f3f7fd; --crop-f: #e2edf8; --crop-g: #efe9f7; --crop-h: #fbfdff;
+}
+
+/* Daytime sky and section colors for each season (night mode uses its own) */
+:root[data-season="spring"]:not(.night) {
+    --sky-1: #bfeaff; --sky-2: #ffe6f2; --sky-3: #fff8d6;
+    --band-skills: #fff5c6; --band-skills-dot: #ffe58c; --band-education: #dbf5d4;
+    --band-work: #ffe0ec; --band-projects: #dcefff; --band-contact: #efe1fd;
+}
+
+:root[data-season="fall"]:not(.night) {
+    --sky-1: #c3dff0; --sky-2: #ffe3c9; --sky-3: #ffcf96;
+    --band-skills: #ffe7bb; --band-skills-dot: #ffcf85; --band-education: #ebeecb;
+    --band-work: #ffdac6; --band-projects: #fbe6d3; --band-contact: #efdbe6;
+}
+
+:root[data-season="winter"]:not(.night) {
+    --sky-1: #b9dbf3; --sky-2: #e4ebfa; --sky-3: #fdebf1;
+    --band-skills: #e7f2fc; --band-skills-dot: #ffffff; --band-education: #dcebf9;
+    --band-work: #fce4ea; --band-projects: #dcf0ec; --band-contact: #e8e2f8;
+}
+
+/* Moonlit snow */
+:root.night[data-season="winter"] {
+    --far-1: #a9b6ec; --far-2: #97a4e0; --ridge: #e4eaff;
+    --meadow: #cfdaff; --meadow-near: #dfe7ff;
+    --crop-a: #bccaf8; --crop-b: #d3ddff; --crop-c: #c5d2fb; --crop-d: #b4c0f3;
+    --crop-e: #ccd7fe; --crop-f: #bac8f7; --crop-g: #c6c4f5; --crop-h: #d8e1ff;
+}
+
+/* Show only the parts of the scene that belong to the current season.
+   These are variables so they also reach the trees, which are drawn once and reused. */
+:root { --in-spring: none; --in-summer: none; --in-fall: none; --in-winter: none; --leafy: inline; }
+:root[data-season="spring"] { --in-spring: inline; }
+:root[data-season="summer"] { --in-summer: inline; }
+:root[data-season="fall"] { --in-fall: inline; }
+:root[data-season="winter"] { --in-winter: inline; --leafy: none; }
+.s-spring { display: var(--in-spring); }
+.s-summer { display: var(--in-summer); }
+.s-fall { display: var(--in-fall); }
+.s-winter { display: var(--in-winter); }
+.s-leafy { display: var(--leafy); }
 
 
 /* ---------- Base ---------- */
@@ -164,12 +241,16 @@ svg.i {
     background: var(--sky-1);
 }
 
+/* The scene keeps its size and sits at the bottom, however long the intro text gets */
 .scene {
     position: absolute;
-    inset: 0;
+    left: 0;
+    bottom: 0;
     width: 100%;
-    height: 100%;
+    height: 760px;
     z-index: -1;
+    -webkit-mask: linear-gradient(transparent, #000 30%);
+    mask: linear-gradient(transparent, #000 30%);
 }
 
 .scene .sky-1 { stop-color: var(--sky-1); }
@@ -177,11 +258,25 @@ svg.i {
 .scene .sky-3 { stop-color: var(--sky-3); }
 .scene .clouds { fill: #fff; opacity: var(--cloud); }
 .scene .night-sky { opacity: var(--night-sky); }
-.scene .hill-far { fill: var(--hill-far); }
-.scene .hill-mid { fill: var(--hill-mid); }
-.scene .hill-near { fill: var(--hill-near); }
-.scene .stem { stroke: var(--stem); stroke-width: 5; stroke-linecap: round; }
-.scene .leaf { fill: var(--stem); }
+.scene .rainbow { opacity: .55; }
+.night .scene .rainbow { opacity: 0; }
+.night .scene .land { filter: brightness(.6) saturate(.85); }
+.night[data-season="winter"] .scene .land { filter: brightness(.68) saturate(1.1); }
+
+.scene .wag { transform-origin: 34px -2px; animation: wag .5s ease-in-out infinite alternate; }
+.scene .sway { transform-origin: -22px -8px; animation: wag 1.8s ease-in-out infinite alternate; }
+.scene .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.8s linear infinite; }
+.scene .bulb { animation: glow 1.8s ease-in-out infinite alternate; }
+.scene .flutter { animation: flutter 6s ease-in-out infinite alternate; }
+.scene .flap { animation: flap .28s ease-in-out infinite alternate; }
+.scene .drift { animation: drift 14s linear infinite; }
+
+@keyframes wag { from { transform: rotate(-7deg); } to { transform: rotate(9deg); } }
+@keyframes blink { 0%, 94%, 100% { transform: scaleY(1); } 97% { transform: scaleY(.1); } }
+@keyframes glow { from { opacity: 1; } to { opacity: .55; } }
+@keyframes flutter { 0% { transform: translate(0, 0); } 35% { transform: translate(22px, -20px); } 70% { transform: translate(-16px, -8px); } 100% { transform: translate(12px, 10px); } }
+@keyframes flap { to { transform: scaleX(.45); } }
+@keyframes drift { from { transform: translate(0, -40px) rotate(0); } to { transform: translate(-90px, 820px) rotate(320deg); } }
 
 .head .wrap {
     display: flex;
@@ -252,7 +347,7 @@ svg.i {
     grid-template-columns: 1.35fr .65fr;
     gap: 48px;
     align-items: center;
-    padding-block: 34px 210px;
+    padding-block: 34px max(338px, calc(22.5vw + 14px));
 }
 
 .hero p {
@@ -635,10 +730,13 @@ svg.i {
 /* ---------- Smaller screens ---------- */
 
 @media (max-width: 860px) {
+    .scene {
+        height: 500px;
+    }
     .hero {
         grid-template-columns: 1fr;
         gap: 34px;
-        padding-bottom: 170px;
+        padding-bottom: 238px;
     }
     .photo {
         order: -1;
