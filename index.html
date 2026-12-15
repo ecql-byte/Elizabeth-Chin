@@ -65,7 +65,111 @@
 
     <section class="skills-main-div" id="skills">
         <div class="skills-illustration">
-            <img src="programmer.gif" alt="Illustration of a person working on a laptop" style="max-width: 100%; height: auto; max-height: 400px;">
+            <!-- Original animated illustration: a cartoon toad working at a laptop and waving hi (animation lives in styles.css) -->
+            <svg class="hero-art" viewBox="0 0 680 430" role="img" aria-labelledby="heroArtTitle" xmlns="http://www.w3.org/2000/svg">
+                <title id="heroArtTitle">Animated cartoon toad working at a laptop and waving hi</title>
+
+                <path class="ha-blob" d="M104 262 C 80 160, 180 72, 300 84 C 380 36, 540 52, 590 150 C 650 230, 628 330, 560 378 L 130 378 C 100 350, 112 300, 104 262 Z"/>
+
+                <g class="ha-symbols">
+                    <text class="ha-float ha-f1" x="112" y="128" font-size="32">{ }</text>
+                    <text class="ha-float ha-f2" x="84" y="236" font-size="28">#</text>
+                    <text class="ha-float ha-f3" x="196" y="74" font-size="26">%</text>
+                    <g class="ha-float ha-f4">
+                        <polyline points="596,252 610,238 622,246 640,224" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+                    </g>
+                </g>
+
+                <!-- coffee mug -->
+                <g class="ha-mug">
+                    <path class="ha-steam ha-s1" d="M143 312 q -8 -9 0 -18 q 8 -9 0 -18"/>
+                    <path class="ha-steam ha-s2" d="M163 312 q -8 -9 0 -18 q 8 -9 0 -18"/>
+                    <path class="ha-line" d="M178 338 h8 a12 12 0 0 1 0 24 h-8" fill="none" stroke-width="5"/>
+                    <rect class="ha-line" x="126" y="324" width="54" height="52" rx="9" fill="#ff8f6b" stroke-width="5"/>
+                </g>
+
+                <!-- plant -->
+                <g class="ha-plant">
+                    <g class="ha-leaves">
+                        <path class="ha-line" d="M594 344 C 570 326, 564 296, 576 276 C 594 294, 598 320, 594 344 Z" fill="#3f9e70" stroke-width="4"/>
+                        <path class="ha-line" d="M594 344 C 598 312, 610 290, 630 284 C 632 310, 618 334, 594 344 Z" fill="#62bf8d" stroke-width="4"/>
+                    </g>
+                    <path class="ha-line" d="M570 342 h48 l-6 34 h-36 Z" fill="#c9785a" stroke-width="5" stroke-linejoin="round"/>
+                </g>
+
+                <g class="ha-toad">
+                    <!-- waving arm: tucked behind the laptop while typing, then swings up to wave -->
+                    <g class="ha-wave-arm">
+                        <path class="ha-arm-outline" d="M440 274 L 498 170"/>
+                        <circle class="ha-skin ha-line" cx="478" cy="146" r="10" stroke-width="4"/>
+                        <circle class="ha-skin ha-line" cx="495" cy="136" r="10" stroke-width="4"/>
+                        <circle class="ha-skin ha-line" cx="513" cy="140" r="10" stroke-width="4"/>
+                        <circle class="ha-skin ha-line" cx="524" cy="155" r="10" stroke-width="4"/>
+                        <circle class="ha-skin ha-line" cx="500" cy="164" r="21" stroke-width="4"/>
+                        <path class="ha-arm-fill" d="M440 274 L 498 170"/>
+                    </g>
+
+                    <!-- typing arm -->
+                    <g class="ha-type-arm">
+                        <path class="ha-arm-outline" d="M232 282 Q 176 318 236 350"/>
+                        <path class="ha-arm-fill" d="M232 282 Q 176 318 236 350"/>
+                    </g>
+
+                    <ellipse class="ha-skin ha-line" cx="340" cy="296" rx="135" ry="82" stroke-width="5"/>
+
+                    <g class="ha-head">
+                        <circle class="ha-skin ha-line" cx="292" cy="112" r="33" stroke-width="5"/>
+                        <circle class="ha-skin ha-line" cx="388" cy="112" r="33" stroke-width="5"/>
+                        <ellipse class="ha-skin ha-line" cx="340" cy="172" rx="102" ry="70" stroke-width="5"/>
+                        <circle class="ha-skin" cx="292" cy="112" r="30.5"/>
+                        <circle class="ha-skin" cx="388" cy="112" r="30.5"/>
+
+                        <circle class="ha-spot" cx="256" cy="158" r="7"/>
+                        <circle class="ha-spot" cx="246" cy="178" r="4"/>
+                        <circle class="ha-spot" cx="424" cy="156" r="6"/>
+                        <circle class="ha-spot" cx="436" cy="175" r="4"/>
+                        <circle class="ha-spot" cx="340" cy="118" r="5"/>
+
+                        <g class="ha-eye">
+                            <circle class="ha-line" cx="292" cy="112" r="21" fill="#fff" stroke-width="4"/>
+                            <g class="ha-pupil">
+                                <circle cx="292" cy="113" r="11" fill="#1b2233"/>
+                                <circle cx="296" cy="108" r="4" fill="#fff"/>
+                            </g>
+                        </g>
+                        <g class="ha-eye">
+                            <circle class="ha-line" cx="388" cy="112" r="21" fill="#fff" stroke-width="4"/>
+                            <g class="ha-pupil">
+                                <circle cx="388" cy="113" r="11" fill="#1b2233"/>
+                                <circle cx="392" cy="108" r="4" fill="#fff"/>
+                            </g>
+                        </g>
+
+                        <ellipse cx="264" cy="198" rx="15" ry="9" fill="#f59fb0" opacity="0.85"/>
+                        <ellipse cx="416" cy="198" rx="15" ry="9" fill="#f59fb0" opacity="0.85"/>
+                        <circle cx="331" cy="162" r="2.6" fill="#1b2233"/>
+                        <circle cx="349" cy="162" r="2.6" fill="#1b2233"/>
+                        <path class="ha-line" d="M298 188 Q 340 222 382 188" fill="none" stroke-width="5" stroke-linecap="round"/>
+                    </g>
+                </g>
+
+                <!-- laptop (seen from behind) -->
+                <g class="ha-laptop">
+                    <rect class="ha-line" x="230" y="234" width="220" height="140" rx="14" fill="#eef1f7" stroke-width="5"/>
+                    <rect class="ha-bar ha-b1" x="313" y="300" width="14" height="24" rx="3" fill="#ac30e9"/>
+                    <rect class="ha-bar ha-b2" x="333" y="284" width="14" height="40" rx="3" fill="#6c63ff"/>
+                    <rect class="ha-bar ha-b3" x="353" y="292" width="14" height="32" rx="3" fill="#2bb3a3"/>
+                    <rect class="ha-line" x="212" y="368" width="256" height="13" rx="6.5" fill="#cfd5e3" stroke-width="4"/>
+                </g>
+
+                <line class="ha-desk" x1="40" y1="381" x2="640" y2="381" stroke-width="5" stroke-linecap="round"/>
+
+                <!-- speech bubble -->
+                <g class="ha-bubble">
+                    <path class="ha-line" d="M548 34 h70 a14 14 0 0 1 14 14 v36 a14 14 0 0 1 -14 14 h-42 l-22 20 l4 -20 h-10 a14 14 0 0 1 -14 -14 v-36 a14 14 0 0 1 14 -14 z" stroke-width="4" stroke-linejoin="round"/>
+                    <text x="583" y="80" text-anchor="middle" font-size="36">Hi!</text>
+                </g>
+            </svg>
         </div>
         <div class="skills-text">
             <h2>What I Do</h2>
