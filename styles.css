@@ -513,6 +513,14 @@ svg.i {
     width: 100%;
 }
 
+/* Icons are centered in four equal columns, so this is the distance from the left edge
+   to the first icon: half of (one column minus the 58px icon). --gap matches the icon grid. */
+.lede,
+.ticks {
+    --gap: 14px;
+    padding-left: calc((100% - 3 * var(--gap)) / 8 - 29px);
+}
+
 .lede {
     font-size: 1.12rem;
     font-weight: 800;
@@ -566,7 +574,8 @@ svg.i {
 .ticks {
     display: grid;
     gap: 8px;
-    padding: 0;
+    padding-block: 0;
+    padding-right: 0;
     list-style: none;
 }
 
@@ -792,6 +801,10 @@ svg.i {
     .skills {
         gap: 16px 6px;
     }
+    .lede,
+    .ticks {
+        --gap: 6px;
+    }
     .skills li {
         font-size: .76rem;
     }
@@ -800,6 +813,10 @@ svg.i {
 @media (max-width: 345px) {
     .skills {
         grid-template-columns: repeat(2, 1fr);
+    }
+    .lede,
+    .ticks {
+        padding-left: calc((100% - var(--gap)) / 4 - 29px);
     }
 }
 
