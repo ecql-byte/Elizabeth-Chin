@@ -296,8 +296,6 @@ input:checked+.slider:before {
     --ha-blob: #262f47;
     --ha-desk: #d5dbea;
     --ha-symbol: #9aa3b8;
-    --ha-skin: #9cbd5a;
-    --ha-spot: #7d9f43;
     display: block;
     width: 100%;
     max-width: 640px;
@@ -322,33 +320,9 @@ input:checked+.slider:before {
     stroke: var(--ha-outline);
 }
 
-.hero-art .ha-skin {
-    fill: var(--ha-skin);
-}
-
-.hero-art .ha-spot {
-    fill: var(--ha-spot);
-}
-
 .hero-art .ha-desk {
     stroke: var(--ha-desk);
     transition: stroke 0.5s;
-}
-
-.hero-art .ha-arm-outline,
-.hero-art .ha-arm-fill {
-    fill: none;
-    stroke-linecap: round;
-}
-
-.hero-art .ha-arm-outline {
-    stroke: var(--ha-outline);
-    stroke-width: 36;
-}
-
-.hero-art .ha-arm-fill {
-    stroke: var(--ha-skin);
-    stroke-width: 27;
 }
 
 .hero-art .ha-symbols text {
@@ -379,35 +353,12 @@ input:checked+.slider:before {
     opacity: 0;
 }
 
-/* One 6-second loop: type with eyes on the screen, then look up, wave and say hi.
-   Without animation (reduced motion) the picture rests in the waving pose. */
-
-.hero-art .ha-wave-arm {
-    transform-origin: 440px 274px;
-    animation: ha-wave 6s ease-in-out infinite;
-}
+/* The "Hi!" bubble pops up on a 6-second loop while the desk scene keeps moving.
+   Without animation (reduced motion) the bubble simply stays visible. */
 
 .hero-art .ha-bubble {
     transform-origin: 554px 118px;
     animation: ha-bubble 6s ease-in-out infinite;
-}
-
-.hero-art .ha-pupil {
-    animation: ha-look 6s ease-in-out infinite;
-}
-
-.hero-art .ha-eye {
-    transform-box: fill-box;
-    transform-origin: center;
-    animation: ha-blink 4.3s linear infinite;
-}
-
-.hero-art .ha-head {
-    animation: ha-bob 3s ease-in-out infinite;
-}
-
-.hero-art .ha-type-arm {
-    animation: ha-type 0.26s ease-in-out infinite alternate;
 }
 
 .hero-art .ha-bar {
@@ -453,45 +404,11 @@ input:checked+.slider:before {
     animation: ha-sway 5s ease-in-out infinite alternate;
 }
 
-@keyframes ha-wave {
-    0%, 36% { transform: rotate(-130deg); }
-    46% { transform: rotate(4deg); }
-    52% { transform: rotate(-12deg); }
-    58% { transform: rotate(12deg); }
-    64% { transform: rotate(-12deg); }
-    70% { transform: rotate(12deg); }
-    76% { transform: rotate(-12deg); }
-    82% { transform: rotate(8deg); }
-    87% { transform: rotate(0deg); }
-    97%, 100% { transform: rotate(-130deg); }
-}
-
 @keyframes ha-bubble {
     0%, 44% { transform: scale(0); opacity: 0; }
     50% { transform: scale(1.1); opacity: 1; }
     54%, 87% { transform: scale(1); opacity: 1; }
     93%, 100% { transform: scale(0); opacity: 0; }
-}
-
-@keyframes ha-look {
-    0%, 36% { transform: translateY(7px); }
-    45%, 88% { transform: translateY(0); }
-    97%, 100% { transform: translateY(7px); }
-}
-
-@keyframes ha-blink {
-    0%, 93%, 100% { transform: scaleY(1); }
-    96% { transform: scaleY(0.08); }
-}
-
-@keyframes ha-bob {
-    0%, 100% { transform: translateY(0); }
-    50% { transform: translateY(3px); }
-}
-
-@keyframes ha-type {
-    from { transform: translateY(0); }
-    to { transform: translateY(3px); }
 }
 
 @keyframes ha-bar {
