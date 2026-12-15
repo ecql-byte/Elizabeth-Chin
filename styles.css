@@ -499,6 +499,16 @@ input:checked+.slider:before {
     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 
+/* Icon tile used when a company has no logo image */
+.experience-logo-icon {
+    width: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    color: #1e2534;
+}
+
 .experience-company {
     font-size: 1.2em;
     font-weight: bold;
