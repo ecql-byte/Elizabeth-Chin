@@ -520,8 +520,8 @@ svg.i {
 
 .skills {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(112px, 1fr));
-    gap: 14px;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 18px 14px;
     margin: 24px 0;
     padding: 0;
     list-style: none;
@@ -549,10 +549,10 @@ svg.i {
     border-radius: 18px;
 }
 
-.skills li:nth-child(4n+1) .ic { background: var(--sky); }
-.skills li:nth-child(4n+2) .ic { background: var(--rose); }
-.skills li:nth-child(4n+3) .ic { background: var(--mint); }
-.skills li:nth-child(4n) .ic { background: var(--lilac); }
+.skills li:nth-child(1) .ic, .skills li:nth-child(8) .ic { background: var(--sky); }
+.skills li:nth-child(2) .ic, .skills li:nth-child(5) .ic { background: var(--rose); }
+.skills li:nth-child(3) .ic, .skills li:nth-child(6) .ic { background: var(--mint); }
+.skills li:nth-child(4) .ic, .skills li:nth-child(7) .ic { background: var(--lilac); }
 
 .skills li:hover .ic {
     animation: hop .45s ease;
@@ -790,7 +790,16 @@ svg.i {
         height: 74px;
     }
     .skills {
-        grid-template-columns: repeat(auto-fill, minmax(92px, 1fr));
+        gap: 16px 6px;
+    }
+    .skills li {
+        font-size: .76rem;
+    }
+}
+
+@media (max-width: 345px) {
+    .skills {
+        grid-template-columns: repeat(2, 1fr);
     }
 }
 
